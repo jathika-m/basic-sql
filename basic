@@ -1,0 +1,16 @@
+-- Create the student table
+CREATE TABLE student (
+    id INT PRIMARY KEY,
+    name VARCHAR(40),
+    mark INT
+);
+
+-- Insert multiple rows into the student table
+INSERT INTO student (id, name, mark) values
+(1, 'ari', 70),
+(2, 'tamil', 45),
+(3, 'sri', 90),
+(4, 'abi', 80),
+(5, 'jathika', 100);
+--to show the table records
+select*from student;
